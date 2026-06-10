@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALOVITA — Yeni Koleksiyon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="container">
+
+      <!-- ─── SOL PANEL: GALERİ ─── -->
+      <section class="panel panel-left">
+
+        <div class="gallery-meta">
+          <span class="gallery-counter" id="counter">01 / 04</span>
+          <span class="gallery-tag">KOLEKSİYON</span>
+        </div>
+
+        <div class="gallery-stage">
+          <div class="gallery-img-wrap">
+            <img id="mainImg" src="" alt="" class="gallery-img" draggable="false">
+          </div>
+          <div class="gallery-caption">
+            <h3 class="gallery-product-name" id="galleryName">—</h3>
+            <p class="gallery-product-desc" id="galleryDesc">—</p>
+          </div>
+        </div>
+
+        <div class="thumbnails" id="thumbnails" role="list">
+          <!-- script.js tarafından oluşturulur -->
+        </div>
+
+      </section>
+
+      <!-- ─── SAĞ PANEL: FORM ─── -->
+      <section class="panel panel-right">
+
+        <div class="brand-header">
+          <span class="eyebrow">YENİ KOLEKSİYON</span>
+          <div class="brand-logo">VALOVITA</div>
+          <h2 class="brand-headline">Işığı yeniden<br><em>tanımlıyoruz.</em></h2>
+          <p class="brand-sub">Yeni koleksiyonumuzu ilk siz keşfedin. Ön siparişe özel avantajlardan yararlanın.</p>
+        </div>
+
+        <div class="form-wrap">
+
+          <div class="form-top-bar">
+            <span class="form-title-label">ÖN SİPARİŞ FORMU</span>
+            <div class="form-product-preview">
+              <div class="form-thumb-wrap">
+                <img id="formImg" src="" alt="" class="form-thumb-img">
+              </div>
+              <span class="form-selected-name" id="formProductName">—</span>
+            </div>
+          </div>
+
+          <form id="preorderForm" novalidate>
+            <input type="hidden" id="selectedProduct" name="product" value="">
+
+            <div class="field">
+              <input type="text" name="name" id="nameInput"
+                     placeholder="Adınız Soyadınız"
+                     autocomplete="name" required>
+            </div>
+            <div class="field">
+              <input type="email" name="email" id="emailInput"
+                     placeholder="E-posta Adresiniz"
+                     autocomplete="email" required>
+            </div>
+            <div class="field">
+              <input type="tel" name="phone" id="phoneInput"
+                     placeholder="Telefon Numaranız"
+                     inputmode="numeric" pattern="[0-9]*"
+                     autocomplete="tel" required>
+            </div>
+
+            <button type="submit" class="cta-btn" id="submitBtn">
+              ÖN SİPARİŞ LİSTESİNE KATIL
+            </button>
+
+            <div id="formMsg" class="form-msg" aria-live="polite"></div>
+          </form>
+
+          <p class="trust-text">Bilgileriniz güvende. Spam içermez.</p>
+
+        </div>
+
+        <div class="benefits">
+          <div class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span class="benefit-label">ÖN SİPARİŞE ÖZEL</span>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span class="benefit-label">İLK ULAŞAN SEN OL</span>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-icon">✦</span>
+            <span class="benefit-label">GÜVENLİ ALIŞVERİŞ</span>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

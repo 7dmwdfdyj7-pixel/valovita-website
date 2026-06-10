@@ -1,0 +1,12 @@
+{
+  "name": "valovita-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "VALOVITA premium ürün ön sipariş sayfası",
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

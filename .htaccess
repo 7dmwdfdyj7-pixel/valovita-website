@@ -1,0 +1,26 @@
+# VALOVITA — Hostinger Apache Yapılandırması
+# /api/submit-preorder isteklerini PHP dosyasına yönlendirir
+
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+# Vercel API yolunu PHP handler'a yönlendir
+RewriteRule ^api/submit-preorder/?$ submit-preorder.php [L,QSA]
+
+# Temel güvenlik başlıkları
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Önbellekleme: statik dosyalar
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
